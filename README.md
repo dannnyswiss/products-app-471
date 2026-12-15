@@ -15,7 +15,7 @@ finding two numbers that add up to a total, and an account with an overdraft lim
 ## Run it
 
 You need Windows, Visual Studio 2022 with the web workload, and the .NET Framework 4.8.1 Developer Pack.
-Open `ProductsApp471.sln`, start the `ProductsApp` project, and run the tests from Test Explorer.
+Open `ProductsApiExercises.sln`, start the `ProductsApp` project, and run the tests from Test Explorer.
 
 ## License
 

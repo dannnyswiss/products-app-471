@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace ProductsApp471.Models
+namespace ProductsApp.Models
 {
     /// <summary>Wagons can be attached to and detached from either end of a train.</summary>
     public class TrainComposition

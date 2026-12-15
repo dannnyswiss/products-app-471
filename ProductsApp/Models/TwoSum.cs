@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace ProductsApp471.Models
+namespace ProductsApp.Models
 {
     public class TwoSum
     {

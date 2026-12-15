@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
-using ProductsApp471.Models;
+using ProductsApp.Models;
 
 namespace ProductsApp.Tests
 {

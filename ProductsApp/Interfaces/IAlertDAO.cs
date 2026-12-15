@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace ProductsApp471.Interfaces
+namespace ProductsApp.Interfaces
 {
     public interface IAlertDAO
     {

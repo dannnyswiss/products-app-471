@@ -1,7 +1,7 @@
-using ProductsApp471.Interfaces;
+using ProductsApp.Interfaces;
 using System;
 
-namespace ProductsApp471.Models
+namespace ProductsApp.Models
 {
     public class AlertService
     {
