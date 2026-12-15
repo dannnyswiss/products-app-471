@@ -9,11 +9,11 @@ namespace ProductsApp471.Models
     {
         public double Balance { get; private set; }
 
-        public double OverdaftLimit { get; private set; }
+        public double OverdraftLimit { get; private set; }
 
 
         public Account(double overdraftLimit) {
-            this.OverdaftLimit = overdraftLimit > 0 ? overdraftLimit : 0;
+            this.OverdraftLimit = overdraftLimit > 0 ? overdraftLimit : 0;
             this.Balance = 0;
         }
 
@@ -27,7 +27,7 @@ namespace ProductsApp471.Models
         }
 
         public bool Withdraw(double amount) {
-            if (this.Balance - amount >= -this.OverdaftLimit && amount >= 0) {
+            if (this.Balance - amount >= -this.OverdraftLimit && amount >= 0) {
                 this.Balance -= amount;
                 return true;
             }

@@ -1,4 +1,4 @@
-﻿using ProductsApp471.Interfaces;
+using ProductsApp471.Interfaces;
 using System;
 
 namespace ProductsApp471.Models
@@ -11,7 +11,6 @@ namespace ProductsApp471.Models
             this._alertDAO = _alertDAO;
         }
 
-        private readonly AlertDAO storage = new AlertDAO();
 
         public Guid RaiseAlert()
         {

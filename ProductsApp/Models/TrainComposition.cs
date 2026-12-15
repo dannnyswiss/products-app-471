@@ -1,55 +1,30 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
-using System.Linq;
 
 namespace ProductsApp471.Models
 {
+    /// <summary>Wagons can be attached to and detached from either end of a train.</summary>
     public class TrainComposition
     {
-        private LinkedList<int> wagons = new LinkedList<int>();
+        private readonly LinkedList<int> wagons = new LinkedList<int>();
 
-        public void AttachWagonFromLeft(int wagonId)
-        {
-            wagons.AddFirst(wagonId);
-        }
+        public void AttachWagonFromLeft(int wagonId) => wagons.AddFirst(wagonId);
 
-        public void AttachWagonFromRight(int wagonId)
-        {
-            wagons.AddLast(wagonId);
-        }
+        public void AttachWagonFromRight(int wagonId) => wagons.AddLast(wagonId);
 
-        public int DetachWagonFromLeft()
+        public int DetachWagonFromLeft() => Detach(wagons.First);
+
+        public int DetachWagonFromRight() => Detach(wagons.Last);
+
+        private int Detach(LinkedListNode<int> wagon)
         {
-            //if (wagons.Any())
-            //{
-            //   // return wagons.Select().RemoveFirst();
-            //}
-            //else
-            //{
+            if (wagon == null)
+            {
                 throw new IndexOutOfRangeException("No Wagons");
-           // }
+            }
+
+            wagons.Remove(wagon);
+            return wagon.Value;
         }
-
-        public int DetachWagonFromRight()
-        {
-           // if (wagons.Any())
-            //{
-            //   // return wagons.RemoveLast();
-            //}
-            //else
-            //{
-                throw new IndexOutOfRangeException("No Wagons");
-           // }
-        }
-
-        //public static void Main(string[] args)
-        //{
-        //    TrainComposition tree = new TrainComposition();
-        //    tree.AttachWagonFromLeft(7);
-        //    tree.AttachWagonFromLeft(13);
-        //    Console.WriteLine(tree.DetachWagonFromRight()); // 7 
-        //    Console.WriteLine(tree.DetachWagonFromLeft()); // 13
-        //}
-
     }
 }
